@@ -12,7 +12,7 @@
   ],
   "branch_count": 3,
   "status": "NON-COMPLIANT",
-  "evaluated_at": "2026-12-01T22:42:31Z",
-  "workflow_run": "https://github.com/TrentBest/TrentBest.github.io/actions/runs/46762518709",
-  "triggering_commit": "7a6bd6a8eea8075aae774a68944442e5798a1229"
+  "evaluated_at": "2026-12-03T03:53:36Z",
+  "workflow_run": "https://github.com/TrentBest/TrentBest.github.io/actions/runs/47031076530",
+  "triggering_commit": "19e8104c451493e5d6324be04d5ae0690f01c212"
 }
